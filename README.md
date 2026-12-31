@@ -1,24 +1,37 @@
-<h1 align="center">Hi 👋, I'm Kapeel Kumar</h1>
-<h3 align="center">A passionate about Data Science, AI</h3>
+# Kapeel Kumar
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kapeel07&label=Profile%20views&color=0e75b6&style=flat" alt="kapeel07" /> </p>
+**Python · Data Analytics · Machine Learning**
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kapeel07" alt="kapeel07" /></a> </p>
+I build data-focused applications with Python and Streamlit. I’m interested in open-source collaboration and remote opportunities in data analytics and machine learning.
 
-- 🌱 I’m currently learning **Data Science/ Machine learning/ Artificial Intelligence**
+## Featured project
 
-- 👨‍💻 All of my projects are available at [https://github.com/Kapeel07](https://github.com/Kapeel07)
+### [SalesPulse](https://github.com/Kapeel07/SalesPulse)
 
-- 📫 How to reach me 4321kumarkapil@gmail.com**
+A Streamlit analytics workspace for exploring CSV and Excel files.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/kapeel-kumar-180a09305/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/kapeel-kumar-180a09305/" height="30" width="40" /></a>
-</p>
+- Inspect data quality and missing values.
+- Clean data with undo and reset support.
+- Explore charts, correlations, and business metrics.
+- Export cleaned data and analysis reports.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+[View source](https://github.com/Kapeel07/SalesPulse) · [Run locally](https://github.com/Kapeel07/SalesPulse#quick-start-windows-powershell)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kapeel07&show_icons=true&locale=en&layout=compact" alt="kapeel07" /></p>
+## Skills and tools
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kapeel07&show_icons=true&locale=en" alt="kapeel07" /></p>
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)](https://plotly.com/python/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](https://git-scm.com/)
+[![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)](https://pytest.org/)
+
+## GitHub activity
+
+[View repositories](https://github.com/Kapeel07?tab=repositories) · [Contribution activity](https://github.com/Kapeel07?tab=overview) · [Pull requests](https://github.com/pulls?q=author%3AKapeel07)
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kapeel-kumar-180a09305/)
